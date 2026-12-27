@@ -1,2 +1,2 @@
-1.2.4
+1.2.5
 dll=https://synthmenu.lol/downloads/ofx.Template.dll
